@@ -1,12 +1,10 @@
 # v2.0.0
 
-**Narrative:** Work over whole plugin and break it down to its core feature (extraction). The emit files part should be done by the bundler / task runner, not by this plugin. In the end other modifications in the pipeline (sourceMap, minimize,  other plugins etc.) should also affect the extracted CSS.
+**Narrative:** Remove features (such as minification) which are available as separate PostCSS plugins. This means support of external PostCSS plugins for the extracted files.
 
 **Agenda:**
-1. move the combine feature into an own plugin / repo
-2. don't emit files within the plugin by default (at the most optional) but use the bundler (webpack) instead
-3. simplify output option if `false` (boolean instead of object)
-4. remove stats option in favor of [postcss/postcss-reporter](https://github.com/postcss/postcss-reporter)
+1. get rid of `combine` and `minimize`
+2. add option to apply any other PostCSS plugin to the extracted files (such as minification)
 
 # v1.0.0
 
